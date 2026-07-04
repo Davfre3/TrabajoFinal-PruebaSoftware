@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TrabajoFinal-ESAN" verbose="1">
+
+    <test name="Pruebas Unitarias - David">
+        <classes>
+            <class name="unitarias.DavidIGVTest"/>
+        </classes>
+    </test>
+
+    <test name="Pruebas Web - David">
+        <classes>
+            <class name="web.DavidEmployeeListTest"/>
+        </classes>
+    </test>
+
+    <test name="Pruebas API - David">
+        <classes>
+            <class name="api.DavidBookingTest"/>
+        </classes>
+    </test>
+
+    <test name="Pruebas Movil - David">
+        <classes>
+            <class name="movil.DavidCarritoTest"/>
+        </classes>
+    </test>
+
+</suite>
